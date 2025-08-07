@@ -26,4 +26,3 @@ Comprehensive analysis of Dow Jones Industrial Average (DJIA) historical data us
 ```bash
 git clone https://github.com/yauheniyadrozd/DJIA-Time-Series-Analysis-1896-2025.git
 cd DJIA-Time-Series-Analysis-1896-2025
-pip install -r requirements.txt
